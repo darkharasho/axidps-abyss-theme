@@ -1,0 +1,12 @@
+{
+  "id": "darkharasho.abyss-theme",
+  "name": "Abyss theme",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Deep navy with a teal glow",
+  "windows": [],
+  "themes": [
+    "themes/abyss.json"
+  ]
+}
